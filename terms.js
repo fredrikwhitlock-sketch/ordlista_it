@@ -959,5 +959,333 @@ const TERMS = [
     category: "Allmänt",
     body: "En schemaläggare i Linux som kör kommandon/skript automatiskt vid bestämda tidpunkter, t.ex. varje natt kl. 03:00.",
     analogy: "En automatisk tidsstyrd provtagare – kör ett protokoll vid bestämd tid utan manuell inblandning."
+  },
+
+  // ── SÄKERHET – tillägg ─────────────────────────────────────────────────────
+  {
+    term: "Malware",
+    abbrev: "Malicious Software",
+    category: "Säkerhet",
+    body: "Samlingsnamn för all skadlig programvara: virus, maskar, trojaner, ransomware och spionprogram. Designad för att skada system, stjäla data eller ge obehörig åtkomst.",
+    analogy: "En kontaminant i en cellkultur – oavsett om det är ett virus, en svamp eller en bakterie är effekten densamma: det stör och förstör din process."
+  },
+  {
+    term: "Ransomware",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Skadlig kod som krypterar offrets filer och kräver lösen (vanligtvis i kryptovaluta) för att låsa upp dem. Sprids ofta via phishing-mejl. Att betala garanterar inte att du får tillbaka datan.",
+    analogy: "Någon låser in frysen med alla dina prover, ger dig ett kontonummer och lovar att skicka nyckeln om du betalar – och du vet inte om nyckeln ens fungerar."
+  },
+  {
+    term: "Phishing",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Bedrägeriattacker via mejl, SMS eller telefon där angripare utger sig för att vara en pålitlig avsändare – bank, chef, IT-support – för att lura ut inloggningsuppgifter eller installera skadlig kod.",
+    analogy: "En falsk kemikalieleverantör som ringer och ber om ditt beställningssystem-lösenord 'för att kontrollera leveransen'. Logotypen ser äkta ut, men avsändaren är det inte."
+  },
+  {
+    term: "DDoS-attack",
+    abbrev: "Distributed Denial of Service",
+    category: "Säkerhet",
+    body: "En attack där tusentals kapade datorer (ett botnet) samtidigt bombarderar en server eller tjänst med trafik tills den kollapsar under belastningen. Syftet är att göra tjänsten otillgänglig, inte att ta sig in i den.",
+    analogy: "Att fylla en laboratoriets enda entrédörr med obehöriga besökare – ingen riktig personal kan ta sig in, men angriparna har inte ens försökt knäcka låset."
+  },
+  {
+    term: "Adware",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Skadlig programvara som automatiskt visar eller laddar ner oönskade annonser på din enhet, ofta installerad i smyg via gratisappar. Modern adware kombineras ofta med spionprogramsfunktioner.",
+    analogy: "En parasit som inte dödar värden men konstant stör ditt arbete och skickar hem rapporter om ditt beteende."
+  },
+  {
+    term: "Spyware",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Programvara som i hemlighet samlar in information om användaren – tangenttryckningar, skärmdumpar, besökta webbsidor – och skickar det till en angripare.",
+    analogy: "En dold datalogger i labbet som registrerar varje åtgärd du gör och exfiltrerar loggarna till en okänd mottagare."
+  },
+  {
+    term: "Trojan",
+    abbrev: "Trojansk häst",
+    category: "Säkerhet",
+    body: "Skadlig kod som döljer sig inuti ett till synes legitimt program. När du installerar 'gratisverktyget' öppnas en bakdörr för angriparen.",
+    analogy: "En reagensflaska med felaktig etikett – innehållet är inte vad det utger sig för att vara, och effekten märks inte förrän skadan är skedd."
+  },
+  {
+    term: "Rootkit",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Skadlig kod som gömmer sig djupt i operativsystemet – ofta i kärnan – och aktivt döljer sin existens för antivirusprogram och användaren. Extremt svår att upptäcka och ta bort.",
+    analogy: "En mikroorganism som kamouflerar sig som kroppens egna celler för att undvika immunförsvaret."
+  },
+  {
+    term: "Keylogger",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Mjukvara (eller hårdvara) som spelar in varje tangenttryckning och skickar informationen till angriparen – lösenord, mejltext, bankkoder och allt annat du skriver.",
+    analogy: "En dold bandspelare vid tangentbordet som transkriberar allt du skriver – inklusive labbboksanteckningar och behörighetskoder."
+  },
+  {
+    term: "APT",
+    abbrev: "Advanced Persistent Threat",
+    category: "Säkerhet",
+    body: "En sofistikerad, långsiktig och riktad attack utförd av välresurserade aktörer, ofta statsunderstödda. APT-aktörer smyger sig in i ett nätverk och stannar månader eller år utan att märkas, för att spionera eller sabotera.",
+    analogy: "En välfinanserad konkurrent som i smyg installerar mätinstrument i ditt labb och läser av resultaten i realtid – under månaders tid utan att du märker något."
+  },
+  {
+    term: "Zero-day",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "En säkerhetsbrist i programvara som ännu är okänd för tillverkaren – och därmed saknar patch. Angripare som känner till bristen kan utnyttja den fritt tills en fix publiceras.",
+    analogy: "En okänd kontamineringskälla i ett protokoll som ger felaktiga resultat – alla kör protokollet i god tro, men ingen vet ännu att det finns ett fel."
+  },
+  {
+    term: "Brute Force",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "En attackmetod där man systematiskt provar alla möjliga kombinationer av lösenord tills rätt hittas. Moderna datorer kan prova miljarder kombinationer per sekund, vilket gör korta lösenord extremt osäkra.",
+    analogy: "Att identifiera en okänd substans genom att köra den mot hela substansbiblioteket ett i taget – garanterat framgångsrikt men extremt resurskrävande."
+  },
+  {
+    term: "Social Engineering",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Att manipulera människor psykologiskt – via tillit, auktoritet, brådska eller nyfikenhet – för att lura dem att avslöja information eller utföra handlingar de annars inte skulle göra. Tekniken 'hackar' människan snarare än datorn.",
+    analogy: "Att utnyttja ett protokolls svagaste länk: inte instrumentet, utan operatören. Teknisk säkerhet hjälper inte om angriparen övertalar rätt person att öppna dörren."
+  },
+  {
+    term: "Spear-phishing",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "En riktad form av phishing anpassad specifikt till offret – med rätt namn, befattning och kontext för att verka trovärdig. Till skillnad från massutskickad phishing är spear-phishing skräddarsydd.",
+    analogy: "Skillnaden mellan att skicka ut ett generiskt reklamblad och ett falskt mejl adresserat till dig personligen, med rätt institutionsnamn och kollegors namn citerade."
+  },
+  {
+    term: "Honeypot",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Ett medvetet exponerat system fyllt med fejkdata, designat för att attrahera angripare. Eftersom inga legitima användare ska komma åt det avslöjar all aktivitet mot honeypotten ett potentiellt angrepp.",
+    analogy: "En fluorescerande fälla i ett ekosystem – attraherar det du vill studera, låter dig observera beteendet utan att röra den riktiga populationen."
+  },
+  {
+    term: "Penetrationstest",
+    abbrev: "Pentest",
+    category: "Säkerhet",
+    body: "En auktoriserad säkerhetsgranskning där etiska hackare systematiskt försöker ta sig in i ett system för att hitta svagheter, innan riktiga angripare gör det. Resultatet är en rapport med konkreta åtgärdsrekommendationer.",
+    analogy: "Att anlita en extern granskare som försöker reproducera, manipulera eller förfalska dina resultat – du vill veta svagheterna innan de exponeras i skarpt läge."
+  },
+  {
+    term: "IAM",
+    abbrev: "Identity and Access Management",
+    category: "Säkerhet",
+    body: "Ett ramverk av processer, policyer och verktyg för att hantera digitala identiteter och styra vem som får tillgång till vilka resurser, när och varför.",
+    analogy: "Labbets behörighetssystem: vem har tillträde till vilket rum, vilken utrustning får de använda, och kan de ens logga in utanför arbetstid?"
+  },
+  {
+    term: "MFA",
+    abbrev: "Multi-Factor Authentication",
+    category: "Säkerhet",
+    body: "Inloggning som kräver minst två oberoende faktorer: något du vet (lösenord), något du har (telefon, säkerhetsnyckel) eller något du är (fingeravtryck). Ett stulet lösenord räcker inte för att ta sig in.",
+    analogy: "Biosäkerhetslås med två steg: ditt kort + din PIN – om kortet stjäls räcker det inte utan att angriparen även känner till koden."
+  },
+  {
+    term: "GDPR",
+    abbrev: "General Data Protection Regulation",
+    category: "Säkerhet",
+    body: "EU:s dataskyddsförordning som reglerar hur personuppgifter får samlas in, lagras och behandlas. Kräver rättslig grund, dataminimering och inbyggd säkerhet. Brott kan leda till böter på upp till 4 % av global omsättning.",
+    analogy: "Etikprövningsmyndighetens regelverk för persondata – du måste motivera varför du samlar in uppgifterna, minimera dem och skydda dem under hela hanteringen."
+  },
+  {
+    term: "NIS2",
+    abbrev: "Network and Information Security Directive 2",
+    category: "Säkerhet",
+    body: "EU:s uppdaterade direktiv för cybersäkerhet (2023) som ställer skärpta krav på riskhantering, säkerhetsåtgärder och incidentrapportering inom kritisk infrastruktur och digitala tjänster.",
+    analogy: "En uppdaterad ISO-standard med utökad räckvidd – fler sektorer berörs och kraven är hårdare."
+  },
+  {
+    term: "Least Privilege",
+    abbrev: "Principen om minsta behörighet",
+    category: "Säkerhet",
+    body: "Säkerhetsprincipen att varje användare, process eller system bara ska ha exakt den behörighet som krävs för uppgiften – varken mer eller mindre. Minskar skadeverkningarna om ett konto komprometteras.",
+    analogy: "Att bara ge en praktikant tillgång till det labb-rum de faktiskt behöver – inte hela byggnaden, inte administrative rättigheter, inte arkivet."
+  },
+  {
+    term: "Zero Trust",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "En säkerhetsmodell som inte litar automatiskt på någon – vare sig de befinner sig inne i eller utanför nätverket. Varje åtkomstförsök verifieras, minsta behörighet tillämpas och aktiviteter loggas kontinuerligt.",
+    analogy: "Att behandla varje person som vill in i ett högsäkerhetslabb som okänd – oavsett om de bär labbrock eller inte måste de bevisa vem de är och vad de ska göra."
+  },
+  {
+    term: "Incident Response",
+    abbrev: "IR",
+    category: "Säkerhet",
+    body: "En förberedd och strukturerad process för att detektera, begränsa, utreda och återhämta sig från säkerhetsincidenter. Definieras i förväg via en IR-plan för att inte behöva improvisera mitt i en kris.",
+    analogy: "Nödprotokoll i ett labb: vad gör du om ett farligt ämne spills? Du har en definierad procedur – larma, avgränsa, sanera, dokumentera – inte en spontan reaktion."
+  },
+  {
+    term: "EDR",
+    abbrev: "Endpoint Detection and Response",
+    category: "Säkerhet",
+    body: "En säkerhetslösning som kontinuerligt övervakar och analyserar aktivitet på endpoints (datorer, servrar) för att detektera misstänkt beteende och möjliggöra snabb respons. Till skillnad från antivirusprogram letar EDR efter beteendemönster, inte bara kända signaturer.",
+    analogy: "Kontinuerlig online-mätning med anomalidetektering – larmar inte bara vid kända felhändelser utan även när mätvärden avviker ovanligt."
+  },
+  {
+    term: "XDR",
+    abbrev: "Extended Detection and Response",
+    category: "Säkerhet",
+    body: "En utvidgning av EDR som samlar in och korrelerar data från hela IT-miljön: endpoints, nätverk, moln och e-post. Genom att se helheten kan XDR detektera avancerade attacker som annars är osynliga i enskilda system.",
+    analogy: "Integrerad övervakning av hela labbprocessen – istället för att övervaka varje instrument separat samlas alla signaler i ett system som kan detektera kausala samband."
+  },
+  {
+    term: "SIEM",
+    abbrev: "Security Information and Event Management",
+    category: "Säkerhet",
+    body: "En central plattform som samlar in, normaliserar och analyserar loggar och händelsedata från hela IT-miljön i realtid. Larmar när mönster tyder på ett säkerhetshot.",
+    analogy: "En central datalogger för hela labbets instrument – samlar alla mätvärden på ett ställe och flaggar automatiskt avvikande mönster för vidare utredning."
+  },
+  {
+    term: "SOC",
+    abbrev: "Security Operations Center",
+    category: "Säkerhet",
+    body: "Ett dedikerat team av säkerhetsexperter som övervakar en organisations IT-miljö dygnet runt, sju dagar i veckan. SOC-teamet triagerar larm, utreder incidenter och samordnar respons.",
+    analogy: "En driftcentral med operatörer som bevakar alla larmgränsvärden i realtid – de avgör om ett larm är en riktig incident eller ett falsklarm och eskalerar vid behov."
+  },
+  {
+    term: "Endpoint Security",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Det samlade skyddet av alla enheter som är anslutna till ett nätverk: bärbara datorer, stationära datorer, servrar, mobiltelefoner och IoT-enheter. Kombinerar antivirusskydd, beteendeanalys och nätverksisolering.",
+    analogy: "Att skydda varje enskild mätstation i ett labb – inte bara nätverket de sitter på, utan varje enskild enhet mot kontaminering utifrån."
+  },
+  {
+    term: "Mikrosegmentering",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "Att dela upp ett nätverk i små, isolerade zoner med strikta regler för vilken kommunikation som tillåts mellan dem. Begränsar hur långt en angripare kan röra sig om de tar sig in i en del av nätverket.",
+    analogy: "Att dela upp ett labb i separata biosäkerhetszoner – en kontaminering i zon 1 hindras automatiskt från att sprida sig till zon 2."
+  },
+  {
+    term: "Immutable Backup",
+    abbrev: null,
+    category: "Säkerhet",
+    body: "En säkerhetskopia som inte kan ändras, krypteras eller raderas under en definierad lagringsperiod – inte ens av en administratör. Kritiskt skydd mot ransomware som annars kan kryptera även säkerhetskopiorna.",
+    analogy: "Arkiverade labböcker i oföränderligt format – en gång inskrivna kan de inte ändras retroaktivt, vilket garanterar deras integritet som bevisunderlag."
+  },
+  {
+    term: "SASE",
+    abbrev: "Secure Access Service Edge",
+    category: "Säkerhet",
+    body: "En modern nätverks- och säkerhetsarkitektur som kombinerar SD-WAN, brandvägg, Zero Trust och andra säkerhetstjänster i en enda molnbaserad lösning. Anpassad för distribuerade organisationer med distansarbetare.",
+    analogy: "En allomfattande labbstandard som samlar ventilation, brandskydd och tillträdeskontroll i ett integrerat system – istället för separata leverantörer för varje funktion."
+  },
+
+  // ── DEVOPS – tillägg ──────────────────────────────────────────────────────
+  {
+    term: "DevSecOps",
+    abbrev: null,
+    category: "DevOps",
+    body: "En utvidgning av DevOps-filosofin där säkerhet integreras som ett naturligt steg i hela utvecklings- och driftprocessen, istället för att behandlas som en separat kontroll i slutet. 'Shift security left' – fånga problem tidigt.",
+    analogy: "Att integrera kvalitetskontroller i varje steg av en syntes istället för att bara köra QC på slutprodukten – säkrare, billigare och snabbare att åtgärda eventuella fel."
+  },
+
+  // ── MOLN – tillägg ────────────────────────────────────────────────────────
+  {
+    term: "On-premise",
+    abbrev: "On-prem",
+    category: "Moln",
+    body: "IT-infrastruktur som ägs och driftsätts i organisationens egna lokaler och på egna servrar, i kontrast till molntjänster. Ger full kontroll men kräver egna resurser för drift och underhåll.",
+    analogy: "Att äga och driva ett eget labb istället för att hyra tid hos ett CRO – full kontroll, men du ansvarar själv för underhåll, kalibrering och kapacitetsplanering."
+  },
+  {
+    term: "Hybridmoln",
+    abbrev: "Hybrid Cloud",
+    category: "Moln",
+    body: "En IT-arkitektur som kombinerar privat infrastruktur (on-prem eller privat moln) med publika molntjänster, och låter data och applikationer röra sig däremellan. Ger flexibilitet och skalbarhet utan att ge upp kontrollen över känslig data.",
+    analogy: "Att ha ett eget labb för konfidentiella analyser men anlita ett CRO för kapacitetskrävande rutinanalyser – bästa av två världar."
+  },
+  {
+    term: "Edge Computing",
+    abbrev: null,
+    category: "Moln",
+    body: "En distribuerad arkitektur där beräkningar utförs nära datakällan – i 'kanten' av nätverket – istället för att skicka all data till ett centralt datacenter eller moln. Minskar latens och bandbreddsanvändning.",
+    analogy: "Att förbehandla och analysera prover direkt i fält istället för att skicka allt till ett centrallabb – snabbare svar, lägre transportkostnad, men kräver utrustning på plats."
+  },
+  {
+    term: "PaaS",
+    abbrev: "Platform as a Service",
+    category: "Moln",
+    body: "En molntjänstmodell där leverantören tillhandahåller hela plattformen för att bygga, testa och driftsätta applikationer. Du skriver koden, leverantören sköter servrar, operativsystem, skalning och nätverkskonfiguration.",
+    analogy: "Att hyra ett fullt utrustat laboratorium – du tar med ditt protokoll och dina prover, all annan infrastruktur är redan på plats."
+  },
+  {
+    term: "Molndrift",
+    abbrev: "Cloud Operations",
+    category: "Moln",
+    body: "Att driftsätta, konfigurera och underhålla servrar och tjänster i en molnmiljö. Inkluderar kostnadsstyrning, säkerhet, prestanda och tillgänglighet för molnbaserade resurser.",
+    analogy: "Att förvalta en instrumentpark som hyrs hos ett externt labb – du väljer konfiguration, bokar kapacitet och ser till att allting fungerar, men äger inte hårdvaran."
+  },
+  {
+    term: "Object Storage",
+    abbrev: null,
+    category: "Moln",
+    body: "En lagringsmodell där data lagras som fristående objekt med unika ID:n och metadata, i stället för som filer i mappar. Extremt skalbart till petabyte-nivå och används för backuper, rådata, mediafiler och big data-analys.",
+    analogy: "En biobank där varje prov har ett unikt ID och rik metadata, och kan hämtas direkt med sitt ID – ingen mapphierarki, obegränsad kapacitet."
+  },
+  {
+    term: "Datacenter",
+    abbrev: null,
+    category: "Allmänt",
+    body: "En fysisk anläggning med servrar, lagringssystem, nätverksutrustning, strömförsörjning och kylning. Kan ägas av en organisation (on-prem) eller av en molnleverantör som hyr ut kapacitet.",
+    analogy: "Maskinrummet bakom scenen – stöddatorn, kylsystemen och strömförsörjningen som all IT-verksamhet vilar på."
+  },
+  {
+    term: "RPO",
+    abbrev: "Recovery Point Objective",
+    category: "Allmänt",
+    body: "Den maximala tid av data som en organisation accepterar att förlora vid en incident. Ett RPO på 4 timmar innebär att säkerhetskopior måste tas minst var fjärde timme.",
+    analogy: "Hur ofta du sparar ett labprotokoll – ett RPO på 1 timme innebär att du maximalt accepterar att förlora en timmes anteckningar om systemet kraschar."
+  },
+  {
+    term: "RTO",
+    abbrev: "Recovery Time Objective",
+    category: "Allmänt",
+    body: "Den maximala tid som ett system får vara nere efter en incident, från avbrott till att systemet är fullt fungerande igen. Kortare RTO kräver dyrare infrastruktur med redundans och snabb failover.",
+    analogy: "Hur lång tid ett instrument får vara ur drift innan det allvarligt påverkar produktionen – en kortare RTO kräver reservinstrument och snabba servicekontrakt."
+  },
+  {
+    term: "IT-infrastruktur",
+    abbrev: null,
+    category: "Allmänt",
+    body: "Summan av alla hårdvaru- och mjukvarukomponenter som en organisations IT bygger på: servrar, nätverk, lagring, operativsystem och kommunikationstjänster.",
+    analogy: "Labbets grundutrustning och lokaler – el, vatten, dragskåp, kylskåp och grundinstrumenten som allt annat arbete förutsätter."
+  },
+  {
+    term: "Digital tvilling",
+    abbrev: "Digital Twin",
+    category: "Allmänt",
+    body: "En digital kopia av ett fysiskt objekt, system eller process som uppdateras med realtidsdata från sensorer. Används för simulering, optimering och felsökning utan att störa det fysiska systemet.",
+    analogy: "En levande in silico-modell av ett fysikaliskt system – du kör simuleringar och testar hypoteser på den digitala kopian innan du rör det riktiga systemet."
+  },
+  {
+    term: "Big Data",
+    abbrev: null,
+    category: "Databaser",
+    body: "Datamängder som är för stora, för snabba eller för varierade för att hanteras med traditionella databaser och analysverktyg. Kräver distribuerad lagring och beräkning – verktyg som Spark, Hadoop eller molnbaserade datalagertjänster.",
+    analogy: "Sekvensering av metagenomiska prover – du genererar terabytes rådata per körnig som inte får plats i Excel och måste processas med dedikerade pipeline-verktyg."
+  },
+  {
+    term: "Data Lake",
+    abbrev: null,
+    category: "Databaser",
+    body: "Ett centraliserat lager för rådata i originalformat – strukturerat (tabeller), semi-strukturerat (JSON) och ostrukturerat (bilder, text). Data lagras 'som det är' utan fördefinierat schema och analyseras vid behov.",
+    analogy: "En biobank utan förhandskrav på provformat – du lägger in råmaterial som det är och beslutar om processningsmetod när du vet vad du ska analysera."
+  },
+  {
+    term: "CMS",
+    abbrev: "Content Management System",
+    category: "Verktyg",
+    body: "Ett verktyg som separerar webbinnehåll (text, bilder, video) från design och kod, så att redaktörer kan publicera och uppdatera innehåll utan programmeringskunskaper. Exempel: WordPress, Drupal.",
+    analogy: "En LIMS (Laboratory Information Management System) för webbinnehåll – du registrerar och publicerar data via ett gränssnitt, utan att behöva förstå den bakomliggande databasen."
   }
 ];
