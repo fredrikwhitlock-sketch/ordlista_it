@@ -1,0 +1,377 @@
+/* ───────────────────────────────────────────
+   Reset & Custom Properties
+─────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:          #f5f7fa;
+  --surface:     #ffffff;
+  --border:      #e2e8f0;
+  --text:        #1a202c;
+  --muted:       #718096;
+  --accent:      #4f46e5;
+  --accent-soft: #eef2ff;
+  --accent-text: #3730a3;
+  --tag-bg:      #e0e7ff;
+  --tag-text:    #3730a3;
+  --shadow:      0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+  --shadow-lg:   0 4px 12px rgba(0,0,0,.10);
+  --radius:      10px;
+  --radius-sm:   6px;
+  --font:        'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Category colours */
+  --cat-miljö:        #22c55e; --cat-miljö-soft:     #f0fdf4;
+  --cat-versionshantering: #f59e0b; --cat-versionshantering-soft: #fffbeb;
+  --cat-devops:       #06b6d4; --cat-devops-soft:    #ecfeff;
+  --cat-moln:         #3b82f6; --cat-moln-soft:      #eff6ff;
+  --cat-webb-api:     #8b5cf6; --cat-webb-api-soft:  #f5f3ff;
+  --cat-ai-ml:        #ec4899; --cat-ai-ml-soft:     #fdf2f8;
+  --cat-databaser:    #14b8a6; --cat-databaser-soft: #f0fdfa;
+  --cat-säkerhet:     #ef4444; --cat-säkerhet-soft:  #fef2f2;
+  --cat-nätverk:      #f97316; --cat-nätverk-soft:   #fff7ed;
+  --cat-verktyg:      #6366f1; --cat-verktyg-soft:   #eef2ff;
+  --cat-process:      #84cc16; --cat-process-soft:   #f7fee7;
+  --cat-allmänt:      #64748b; --cat-allmänt-soft:   #f8fafc;
+}
+
+/* ───────────────────────────────────────────
+   Base
+─────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ───────────────────────────────────────────
+   Header
+─────────────────────────────────────────── */
+header {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  color: white;
+  padding: 2rem 1.5rem 1.75rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(79,70,229,.35);
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.header-icon {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+h1 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.header-subtitle {
+  font-size: 0.85rem;
+  opacity: 0.82;
+  margin-top: 0.1rem;
+}
+
+.header-stats {
+  font-size: 0.8rem;
+  opacity: 0.85;
+  background: rgba(255,255,255,.15);
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+/* ───────────────────────────────────────────
+   Controls
+─────────────────────────────────────────── */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  flex: 1;
+  width: 100%;
+}
+
+.controls {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* Search */
+.search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.85rem;
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+#search {
+  width: 100%;
+  padding: 0.72rem 2.5rem 0.72rem 2.5rem;
+  font-size: 1rem;
+  font-family: var(--font);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+  transition: border-color .2s;
+  box-shadow: var(--shadow);
+}
+
+#search:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(79,70,229,.15);
+}
+
+.clear-btn {
+  position: absolute;
+  right: 0.7rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: var(--muted);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+.clear-btn:hover { background: var(--bg); }
+
+/* Category filters */
+.filter-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .2s;
+  background: var(--surface);
+  color: var(--muted);
+  box-shadow: var(--shadow);
+}
+
+.filter-btn:hover {
+  border-color: currentColor;
+  opacity: 0.9;
+}
+
+.filter-btn.active {
+  color: white !important;
+}
+
+.filter-btn[data-cat="Alla"] {
+  background: var(--accent);
+  color: white;
+}
+
+/* ───────────────────────────────────────────
+   Glossary grid
+─────────────────────────────────────────── */
+#glossary {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1rem;
+}
+
+/* ───────────────────────────────────────────
+   Card
+─────────────────────────────────────────── */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transition: box-shadow .2s, transform .15s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--cat-color, var(--accent));
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.card-term {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.2px;
+}
+
+.card-abbrev {
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  margin-top: 0.1rem;
+}
+
+.card-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 10px;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.card-body {
+  font-size: 0.88rem;
+  color: #374151;
+  line-height: 1.65;
+}
+
+.card-analogy {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-style: italic;
+  border-left: 3px solid var(--cat-color, var(--accent));
+  padding-left: 0.6rem;
+  margin-top: 0.1rem;
+}
+
+.card-analogy::before {
+  content: '🔬 Liknelse: ';
+  font-style: normal;
+  font-weight: 600;
+  color: var(--cat-color, var(--accent));
+}
+
+/* Highlight matched text */
+mark {
+  background: #fef08a;
+  color: inherit;
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+/* ───────────────────────────────────────────
+   No results
+─────────────────────────────────────────── */
+.no-results {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: var(--muted);
+}
+
+.no-results span { font-size: 3rem; display: block; margin-bottom: 0.75rem; }
+.no-results p { margin-bottom: 1rem; font-size: 1rem; }
+
+.no-results button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-family: var(--font);
+}
+
+/* ───────────────────────────────────────────
+   Footer
+─────────────────────────────────────────── */
+footer {
+  text-align: center;
+  padding: 1.25rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+/* ───────────────────────────────────────────
+   Responsive
+─────────────────────────────────────────── */
+@media (max-width: 600px) {
+  h1 { font-size: 1.3rem; }
+  .header-icon { font-size: 1.7rem; }
+  #glossary { grid-template-columns: 1fr; }
+}
+
+/* ───────────────────────────────────────────
+   Category colour mapping (JS also uses these)
+─────────────────────────────────────────── */
+.cat-miljö         { --cat-color: var(--cat-miljö);         background: var(--cat-miljö-soft);         color: var(--cat-miljö); }
+.cat-versionshantering { --cat-color: var(--cat-versionshantering); background: var(--cat-versionshantering-soft); color: var(--cat-versionshantering); }
+.cat-devops        { --cat-color: var(--cat-devops);        background: var(--cat-devops-soft);        color: var(--cat-devops); }
+.cat-moln          { --cat-color: var(--cat-moln);          background: var(--cat-moln-soft);          color: var(--cat-moln); }
+.cat-webb-api      { --cat-color: var(--cat-webb-api);      background: var(--cat-webb-api-soft);      color: var(--cat-webb-api); }
+.cat-ai-ml         { --cat-color: var(--cat-ai-ml);         background: var(--cat-ai-ml-soft);         color: var(--cat-ai-ml); }
+.cat-databaser     { --cat-color: var(--cat-databaser);     background: var(--cat-databaser-soft);     color: var(--cat-databaser); }
+.cat-säkerhet      { --cat-color: var(--cat-säkerhet);      background: var(--cat-säkerhet-soft);      color: var(--cat-säkerhet); }
+.cat-nätverk       { --cat-color: var(--cat-nätverk);       background: var(--cat-nätverk-soft);       color: var(--cat-nätverk); }
+.cat-verktyg       { --cat-color: var(--cat-verktyg);       background: var(--cat-verktyg-soft);       color: var(--cat-verktyg); }
+.cat-process       { --cat-color: var(--cat-process);       background: var(--cat-process-soft);       color: var(--cat-process); }
+.cat-allmänt       { --cat-color: var(--cat-allmänt);       background: var(--cat-allmänt-soft);       color: var(--cat-allmänt); }

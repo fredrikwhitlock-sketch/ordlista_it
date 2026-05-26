@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT-ordlista för naturvetare</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="header-title">
+        <span class="header-icon">🔬</span>
+        <div>
+          <h1>IT-ordlista</h1>
+          <p class="header-subtitle">för naturvetare och andra nyfikna</p>
+        </div>
+      </div>
+      <div class="header-stats" id="stats">
+        Laddar…
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="controls">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input
+          type="search"
+          id="search"
+          placeholder="Sök på begrepp eller förklaring…"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button class="clear-btn" id="clearSearch" aria-label="Rensa sökning" style="display:none">✕</button>
+      </div>
+      <div class="filter-wrap" id="categoryFilters">
+        <!-- Buttons injected by JS -->
+      </div>
+    </div>
+
+    <div id="noResults" class="no-results" style="display:none">
+      <span>😕</span>
+      <p>Inga begrepp matchade din sökning.</p>
+      <button onclick="clearAll()">Rensa filter</button>
+    </div>
+
+    <div id="glossary">
+      <!-- Cards injected by JS -->
+    </div>
+  </main>
+
+  <footer>
+    <p>Byggd med ❤️ för naturvetare som möter IT-världen &nbsp;·&nbsp; <a href="https://github.com/fredrikwhitlock-sketch/ordlista_it" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script src="terms.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
